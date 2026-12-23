@@ -1,0 +1,26 @@
+JOB OPENING 1
+
+Job title: Junior AI / Python Developer
+Company / department: NovaLearn Technologies, Engineering
+Minimum experience: 1 year (internship experience counts)
+Educational qualification: Bachelor's degree in Computer Science, IT or a related field
+
+Required skills:
+- Python
+- Building or using REST APIs (FastAPI or Flask)
+- SQL and relational databases
+- Git and GitHub
+
+Preferred skills (good to have):
+- Experience with LLM or Generative AI APIs (for example Google Gemini)
+- Basic machine learning knowledge
+- React or basic frontend skills
+- Docker or cloud basics
+
+Job description:
+We are looking for a Junior AI / Python Developer to join our small product team. You will build backend
+services that power our learning platform, connect them to AI models, and help ship new features every
+two weeks. You will write clean Python code, design simple database tables, build and test REST APIs, and
+work with senior engineers through code reviews. You will also help us try out Generative AI features, such
+as summarising documents and generating practice questions. We value curiosity, clear communication and
+steady learning.

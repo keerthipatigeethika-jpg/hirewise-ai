@@ -1,0 +1,3 @@
+Name: Test Person
+Skills: Python, SQL
+(This is a .txt file. The app accepts only PDF and DOCX.)

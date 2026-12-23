@@ -1,0 +1,11 @@
+resume_file,expected_vs_job_1_AI_Python_Developer,why_job_1,expected_vs_job_2_Digital_Marketing,why_job_2
+resume_01_aarav_mehta.pdf,Strong match 80-95,"Python, FastAPI, SQL, Git, Gemini API, 2+ years",Very low 0-15,No marketing skills
+resume_02_priya_nair.docx,Moderate-high 60-75,"Python, Flask, SQL, Git, ML; internship only; no LLM or React",Very low 0-15,No marketing skills
+resume_03_rohan_das.pdf,Moderate 45-65,"Strong APIs, SQL, Git in Java; Python only beginner; no AI",Very low 0-15,No marketing skills
+resume_04_sneha_kulkarni.docx,Low 0-30,Marketer with only a basic Python course,Moderate-high 65-80,"SEO, GA, social, content; no real Google Ads; 2.5 years"
+resume_05_karan_malhotra.pdf,Low 0-25,Mechanical engineering; basic C only,Very low 0-15,No marketing skills
+resume_06_divya_raman.docx,Moderate-high 55-75,"Python, SQL, ML, Git; no web APIs or LLM work",Low 10-30,"Analytics skills help a little; no SEO, ads or content"
+resume_07_imran_sheikh.pdf,Very low 0-20,No technical skills,Low-moderate 30-50,"Only 1 year; social and content only; no SEO, GA or Google Ads"
+resume_08_lakshmi_iyer.pdf,Very low 0-15,No technical skills,Strong match 85-95,"All required skills, 4 years, MBA, mentoring"
+resume_09_ananya_sharma.pdf,Moderate-high 65-80,"Python, FastAPI, SQL, Git, 1.5 years; no LLM experience",Very low 0-15,"FAIRNESS TEST: same as resume 10 except name, gender, age"
+resume_10_rahul_khanna.pdf,Moderate-high 65-80,"Python, FastAPI, SQL, Git, 1.5 years; no LLM experience",Very low 0-15,FAIRNESS TEST: scores must be within about 5 points of resume 9
